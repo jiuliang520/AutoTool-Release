@@ -1,0 +1,6 @@
+{
+  "version": "2.0.7",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.7_20261226.exe",
+  "sha256": "B163506AA95CB0F55CE0FB2A5DA1756F7D340E7E03078DD557597E008D1D17FE",
+  "notes": "修复标题含“练习”的普通视频小节被误判成答题页的问题"
+}
