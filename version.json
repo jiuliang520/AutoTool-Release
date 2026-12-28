@@ -1,6 +1,6 @@
 {
-  "version": "2.0.17",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.17_20261227.exe",
-  "sha256": "47B9CA493593270643C46BECA1C3DD570AA1532A662B4EF87D5D378FC7DC944A",
-  "notes": "修复多处低危稳定性问题：暂停状态恢复、视频通过识别、弹题异常转人工、填空与答题页识别、更新安装超时中止、光标坐标识别等。"
+  "version": "2.0.18",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.18_20261228.exe",
+  "sha256": "3776A7D53BCC28F9E07F526E9A711D3CC32544234D4CD0AB3B1C9A52CF2232EE",
+  "notes": "自动更新改为多线路：官方线路重试和备用接口兜底，安装包自动探测最快加速线路下载，失败自动切换并保持官方 SHA-256 校验。"
 }
