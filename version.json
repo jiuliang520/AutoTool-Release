@@ -1,6 +1,6 @@
 {
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.26_20261228.exe",
-  "sha256": "3F79ED959672930C4CE72B2D9D4CC81B5BAF1203EFE3733E6AE8AEBC9891938D",
-  "version": "2.0.26",
-  "notes": "修复切换知识点时视频漏管：播放器重建先等待加载，不立刻判失败。\n暂时没读到视频不再误判为倍速不可用，只有实际测速失败才降回 1 倍速。\n切换后核对章节和视频身份，不再沿用旧时长和旧 jobId。"
+  "version": "2.0.31",
+  "notes": "清理面板文案、注释、日志和文档中的平台中文名称，功能不变。",
+  "sha256": "c4fe2bb53ce34e9fd44a9e943e29125ab355dfee1afa901fe13428906cbece25",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.31_20261228.exe"
 }
