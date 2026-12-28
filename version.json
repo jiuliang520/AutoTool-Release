@@ -1,6 +1,6 @@
 {
-  "version": "2.0.18",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.18_20261228.exe",
-  "sha256": "3776A7D53BCC28F9E07F526E9A711D3CC32544234D4CD0AB3B1C9A52CF2232EE",
-  "notes": "自动更新改为多线路：官方线路重试和备用接口兜底，安装包自动探测最快加速线路下载，失败自动切换并保持官方 SHA-256 校验。"
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.26_20261228.exe",
+  "sha256": "3F79ED959672930C4CE72B2D9D4CC81B5BAF1203EFE3733E6AE8AEBC9891938D",
+  "version": "2.0.26",
+  "notes": "修复切换知识点时视频漏管：播放器重建先等待加载，不立刻判失败。\n暂时没读到视频不再误判为倍速不可用，只有实际测速失败才降回 1 倍速。\n切换后核对章节和视频身份，不再沿用旧时长和旧 jobId。"
 }
