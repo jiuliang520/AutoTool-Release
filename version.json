@@ -1,7 +1,7 @@
 {
-  "version": "2.0.33",
-  "notes": "修复 2.0.32 排查报告中的主流程、答题链路、更新、插件核心与界面输入问题，并加固状态写入、内部接口校验与安装测试；详细见修复说明。",
-  "sha256": "bc9c2f008a5011f7c3c7af9d9250c23e9e26fe085f74e5d350bc07774d4edcb9",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.33_20261229.exe",
-  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.33/AutoTool_Setup_2.0.33_20261229.exe"
+  "version": "2.0.36",
+  "notes": "修复自动更新：退出时等待旧面板进程退出再启动安装器；离线复用已校验安装包；记录并在关于页展示上次安装结果；放行退出信号触发安装；任务运行时跳过；手动安装的包退出时直接安装（不因自动更新开关跳过），后台自动包仍复核开关；小快板底部直接显示关闭全部，移除弹出菜单。",
+  "sha256": "6a40b15c5c8e9f3573cd0855e7bdb607f83746590e68e963a2362fb7f7dae581",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.36_20261229.exe",
+  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.36/AutoTool_Setup_2.0.36_20261229.exe"
 }
