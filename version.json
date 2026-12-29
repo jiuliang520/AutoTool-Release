@@ -1,6 +1,7 @@
 {
-  "version": "2.0.31",
-  "notes": "清理面板文案、注释、日志和文档中的平台中文名称，功能不变。",
-  "sha256": "c4fe2bb53ce34e9fd44a9e943e29125ab355dfee1afa901fe13428906cbece25",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.31_20261228.exe"
+  "version": "2.0.32",
+  "notes": "更新下载优先走 GitHub Releases 线路，失败自动切回原官方地址；功能不变。",
+  "sha256": "256b02f1208156405fce32c5b199faec32390fb2f670b48902eabd844ebc692c",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.32_20261229.exe",
+  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.32/AutoTool_Setup_2.0.32_20261229.exe"
 }
