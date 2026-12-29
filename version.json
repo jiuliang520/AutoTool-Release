@@ -1,7 +1,7 @@
 {
-  "version": "2.0.32",
-  "notes": "更新下载优先走 GitHub Releases 线路，失败自动切回原官方地址；功能不变。",
-  "sha256": "256b02f1208156405fce32c5b199faec32390fb2f670b48902eabd844ebc692c",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.32_20261229.exe",
-  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.32/AutoTool_Setup_2.0.32_20261229.exe"
+  "version": "2.0.33",
+  "notes": "修复 2.0.32 排查报告中的主流程、答题链路、更新、插件核心与界面输入问题，并加固状态写入、内部接口校验与安装测试；详细见修复说明。",
+  "sha256": "bc9c2f008a5011f7c3c7af9d9250c23e9e26fe085f74e5d350bc07774d4edcb9",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.33_20261229.exe",
+  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.33/AutoTool_Setup_2.0.33_20261229.exe"
 }
