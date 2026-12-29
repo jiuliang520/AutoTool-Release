@@ -1,7 +1,7 @@
 {
-  "version": "2.0.36",
-  "notes": "修复自动更新：退出时等待旧面板进程退出再启动安装器；离线复用已校验安装包；记录并在关于页展示上次安装结果；放行退出信号触发安装；任务运行时跳过；手动安装的包退出时直接安装（不因自动更新开关跳过），后台自动包仍复核开关；小快板底部直接显示关闭全部，移除弹出菜单。",
-  "sha256": "6a40b15c5c8e9f3573cd0855e7bdb607f83746590e68e963a2362fb7f7dae581",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.36_20261229.exe",
-  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.36/AutoTool_Setup_2.0.36_20261229.exe"
+  "version": "2.0.40",
+  "notes": "小悬浮窗强化鼠标移动告警：日志第一行加警示图标、日志框变为琥珀告警态、顶部加告警图标；不新增告警类型，不使用表情符号。",
+  "sha256": "b79551c58a8487b294114c265aef274ca8530616d6293469134116f725c2d630",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.40_20261229.exe",
+  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.40/AutoTool_Setup_2.0.40_20261229.exe"
 }
