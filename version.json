@@ -1,8 +1,8 @@
 {
-  "version": "2.0.41",
-  "notes": "自动更新链路全面加固：更新清单 ed25519 离线验签、退出安装前复核 SHA-256、安装期间启动拦截、安装脚本复查残留进程并记录结果、元数据支持镜像与总超时；下载支持断点续传/指数退避/磁盘预检/校验失败换线路重试；新增控制台首页更新状态、修复授权提示与按钮文案。",
-  "sha256": "db458112159d3316bd5832b20276d2aeb8482777b75ec35907ea3c4df8ebc045",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.41_20261229.exe",
-  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.41/AutoTool_Setup_2.0.41_20261229.exe",
-  "sig": "raHTULnbw6VeJDuhwLOyzoUsrCZ+JgysSjEXcoMW8zinwDbUzsb0E/1wIXB7oaxOSJ77ifgY6GbXODngjtlYCg=="
+  "version": "2.0.43",
+  "notes": "修复答题「答完就交」不提交与卡住：提交前整页回读兼容选中标记挂在选项行上的情况，多空填空题每一空都算已填；补全「确认交卷 / 确定交卷」等确认按钮，点确认后页面显示提交成功就立即收尾，提交超时后页面已显示成功也按已提交处理，避免同一张卷子反复重做。",
+  "sha256": "0671764a1272926d78285c4e85c2e5f9658b372d94e3d2a6de726dc793002af4",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.43_20261229.exe",
+  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.43/AutoTool_Setup_2.0.43_20261229.exe",
+  "sig": "E6bPNAHjQYPb4rRjbzUhGLPxuKHpbEk7cpVzdkYl/BIU3YfgwEEiWSAUg32L6NQgfSDp/9vdjOvYhpWezK1ECA=="
 }
