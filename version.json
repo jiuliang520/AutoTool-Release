@@ -1,8 +1,8 @@
 {
-  "version": "2.0.43",
-  "notes": "修复答题「答完就交」不提交与卡住：提交前整页回读兼容选中标记挂在选项行上的情况，多空填空题每一空都算已填；补全「确认交卷 / 确定交卷」等确认按钮，点确认后页面显示提交成功就立即收尾，提交超时后页面已显示成功也按已提交处理，避免同一张卷子反复重做。",
-  "sha256": "0671764a1272926d78285c4e85c2e5f9658b372d94e3d2a6de726dc793002af4",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.43_20261229.exe",
-  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.43/AutoTool_Setup_2.0.43_20261229.exe",
-  "sig": "E6bPNAHjQYPb4rRjbzUhGLPxuKHpbEk7cpVzdkYl/BIU3YfgwEEiWSAUg32L6NQgfSDp/9vdjOvYhpWezK1ECA=="
+  "version": "2.0.44",
+  "notes": "鼠标移动告警超过 5 分钟自动消失，小快板恢复普通样式；悬浮窗最近日志不再残留该告警日志，面板完整日志仍保留。",
+  "sha256": "4a40b844185f72f0639f5b1da2430bb5af9e9cc3abfc4744e77f8cf374ee4c6b",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.44_20261230.exe",
+  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.44/AutoTool_Setup_2.0.44_20261230.exe",
+  "sig": "sSgakUBbBm871qwRdW0UHdPLI1bmmhzoSL7bdq/mHCpWnluQOZLueBZCNEKwrb9t469oMGgHiSjYnJcNUEiOAg=="
 }
