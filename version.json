@@ -1,8 +1,8 @@
 {
-  "version": "2.0.47",
-  "notes": "- 「关于」页新增本地公告卡片，离线也能查看\n- 任务运行期间每 20 分钟自动检查一次更新，不打断任务",
-  "sha256": "8836d2c2a0462e941964e0c35e258113413d9c9152d93aa6ddb4a718298c6dd6",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.47_20261231.exe",
-  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.47/AutoTool_Setup_2.0.47_20261231.exe",
-  "sig": "wIV1IWPyqz7/rMcEqKwzRb93i+MFfTdGm0qk9cPU5PKXeBhZ27es/1SwaQDzR6um5yOFQjmBn6p3zh1sZiILBA=="
+  "version": "2.0.50",
+  "notes": "- 用户管理支持保存多个账号，并可选择当前运行账号\n- 拉取课程列表新增真实分阶段进度条\n- 修复答题自动交：只认点击提交或确认后发出的请求响应，避免自动保存响应被误判为提交成功\n- 默认「覆盖率达到阈值才交」模式新增提交前整页回读，不达阈值只保存草稿、不交卷",
+  "sha256": "262c2cb477a1adf62c6aa2567e1326efb2f18db26422b7c0ce07baf7bb0ad10a",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.50_20261231.exe",
+  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.50/AutoTool_Setup_2.0.50_20261231.exe",
+  "sig": "BMAaXl+2I19stI2TSAMcjqJGtU3CXf8E9MzTLeBvrwFPoHZqyR36TKfdSXfUV5iXZ/Hjm9ah7wQLO5PGiGIwAw=="
 }
