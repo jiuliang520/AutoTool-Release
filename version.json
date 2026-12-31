@@ -1,8 +1,8 @@
 {
-  "version": "2.0.44",
-  "notes": "鼠标移动告警超过 5 分钟自动消失，小快板恢复普通样式；悬浮窗最近日志不再残留该告警日志，面板完整日志仍保留。",
-  "sha256": "4a40b844185f72f0639f5b1da2430bb5af9e9cc3abfc4744e77f8cf374ee4c6b",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.44_20261230.exe",
-  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.44/AutoTool_Setup_2.0.44_20261230.exe",
-  "sig": "sSgakUBbBm871qwRdW0UHdPLI1bmmhzoSL7bdq/mHCpWnluQOZLueBZCNEKwrb9t469oMGgHiSjYnJcNUEiOAg=="
+  "version": "2.0.45",
+  "notes": "第一批稳定性修复：修复豆包答题解析串槽、超时残留旧回复、解释句当答案；修正课程扫描“0个待完成任务点”和完成态误判；修复判断题/多选题、空题目回读和覆盖率门槛；目录复核无帧或异常不再静默算完成。",
+  "sha256": "b148c8443127b7a3d53112bd22924257d72775954c8e600104597eeaa5365dc6",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.45_20261230.exe",
+  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.45/AutoTool_Setup_2.0.45_20261230.exe",
+  "sig": "lhYrFqNrSDz93HjmUc6URAbW9vx8uK8DB7mMDGYSyq57OeTA6vYLtVLXbH/L53AwTKJf6CMlySq9sE0/sZ5yCA=="
 }
