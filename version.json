@@ -1,8 +1,8 @@
 {
-  "version": "2.0.50",
-  "notes": "- 用户管理支持保存多个账号，并可选择当前运行账号\n- 拉取课程列表新增真实分阶段进度条\n- 修复答题自动交：只认点击提交或确认后发出的请求响应，避免自动保存响应被误判为提交成功\n- 默认「覆盖率达到阈值才交」模式新增提交前整页回读，不达阈值只保存草稿、不交卷",
-  "sha256": "262c2cb477a1adf62c6aa2567e1326efb2f18db26422b7c0ce07baf7bb0ad10a",
-  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.50_20261231.exe",
-  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.50/AutoTool_Setup_2.0.50_20261231.exe",
-  "sig": "BMAaXl+2I19stI2TSAMcjqJGtU3CXf8E9MzTLeBvrwFPoHZqyR36TKfdSXfUV5iXZ/Hjm9ah7wQLO5PGiGIwAw=="
+  "version": "2.0.51",
+  "notes": "- 文档翻阅改为按剩余距离和剩余时间动态配速，设置的总时长能真正把长文档翻到底，不再因预算到点半路停下\n- 预算用完仍未到底时继续用真实滚轮连续收尾，直到真正到底；滚轮失效或达到循环安全上限才停止并记录\n- 日志和待人工文案区分「文档未翻到底」与「翻到底仍未标记完成」，多份文档标明是第几份",
+  "sha256": "dc9c5052ee3f5e3bdaf846752120a524c778eb81c7bec35e4daf7d9394f3f709",
+  "url": "https://raw.githubusercontent.com/jiuliang520/AutoTool-Release/main/%E8%BD%AC%E5%8F%91%E7%94%A8_%E8%87%AA%E5%8A%A8%E5%B7%A5%E5%85%B7_Setup_2.0.51_20270102.exe",
+  "release_url": "https://github.com/jiuliang520/AutoTool-Release/releases/download/v2.0.51/AutoTool_Setup_2.0.51_20270102.exe",
+  "sig": "NEjzT6oUXaMmAP566l40mxQVt7Duv1fi/nYw1xczNAcb6Ol0bBSG0AtvfNSEmPTlqMz7wa+8k0vfV7iZyJgBCQ=="
 }
